@@ -8,13 +8,13 @@ Prediksi stok dan belanja harian untuk kafe dan warung. Takar membaca data kasir
 
 ![Takar: rencana belanja besok untuk Dapur Sanggar](docs/screenshots/01-belanja-besok.png)
 
-> **Concept project.** Takar dibuat oleh [ADFA STONES](https://adfa-stones.vercel.app) sebagai contoh layanan data dan otomasi. Dapur Sanggar, kafe dan dapur di Yogyakarta yang tampil di sini, bukan usaha sungguhan, dan seluruh angkanya fiktif.
+> **Concept project.** Takar dibuat oleh [ADFA STONES](https://adfastones.com) sebagai contoh layanan data dan otomasi. Dapur Sanggar, kafe dan dapur di Yogyakarta yang tampil di sini, bukan usaha sungguhan, dan seluruh angkanya fiktif.
 
 ## 🇬🇧 In English
 
 Takar is a stock forecasting and daily ordering tool for cafés and small restaurants. Every night it forecasts how many of each dish will sell tomorrow, turns that into a shopping list per supplier (minus the stock that is still fresh), and sends it out on WhatsApp. Ingredients close to expiry are flagged with a dish idea to use them up.
 
-It is a concept project by [ADFA STONES](https://adfa-stones.vercel.app). The business, Dapur Sanggar, is fictional and so is every number. A year of sales is generated in the browser from the calendar, so the demo always plans for the real "tomorrow". Switch languages with the `ENG | ID` toggle, or open [the English view](https://takar-stok.vercel.app/?lang=en) directly.
+It is a concept project by [ADFA STONES](https://adfastones.com). The business, Dapur Sanggar, is fictional and so is every number. A year of sales is generated in the browser from the calendar, so the demo always plans for the real "tomorrow". Switch languages with the `ENG | ID` toggle, or open [the English view](https://takar-stok.vercel.app/?lang=en) directly.
 
 ## Masalah yang dijawab
 
