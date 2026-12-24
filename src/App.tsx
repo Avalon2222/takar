@@ -184,7 +184,7 @@ export function App() {
         <span>{t.footer(new Date().getFullYear())}</span>
         <span className="footer-links">
           <a href={AGENCY_URL} target="_blank" rel="noreferrer">
-            adfa-stones.vercel.app
+            adfastones.com
           </a>
           <a href={REPO_URL} target="_blank" rel="noreferrer">
             GitHub

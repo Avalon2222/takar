@@ -1,7 +1,7 @@
 import type { FactorId } from "./model";
 import type { Lang } from "./format";
 
-export const AGENCY_URL = "https://adfa-stones.vercel.app";
+export const AGENCY_URL = "https://adfastones.com";
 export const REPO_URL = "https://github.com/Avalon2222/takar";
 
 export type TabId = "order" | "forecast" | "stock" | "savings" | "how";
