@@ -97,6 +97,14 @@ export function App() {
     document.getElementById("tabs")?.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
   }, []);
 
+  /** Logo membawa kembali ke tab pertama, di paling atas halaman. */
+  const home = useCallback((event: React.MouseEvent) => {
+    event.preventDefault();
+    setTab("order");
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    window.scrollTo({ top: 0, behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }, []);
+
   const closeIntro = useCallback(() => {
     setIntro(false);
     try {
@@ -123,7 +131,7 @@ export function App() {
         </a>
       </div>
       <header className="topbar">
-        <div className="brand">
+        <a className="brand" href="#" onClick={home}>
           <Logo />
           <div>
             <strong>Takar</strong>
@@ -131,7 +139,7 @@ export function App() {
               {BUSINESS.name} · {BUSINESS.city}
             </span>
           </div>
-        </div>
+        </a>
         <div className="top-actions">
           <span className="clock">
             <span className="live-dot" aria-hidden="true" />
