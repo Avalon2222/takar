@@ -77,4 +77,4 @@ tests/        tes Vitest
 
 ## Lisensi
 
-MIT. Lihat [LICENSE](LICENSE).
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
